@@ -2,7 +2,9 @@
 
 I use SQL to turn transaction-level data into operational KPIs and identify revenue and profit patterns across regions and categories. This portfolio case study uses 1,200 synthetic orders, not confidential client data.
 
-![Computed SQL analysis preview](analysis_preview.png)
+![Data-derived interactive dashboard design](analysis_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
 
 ## Results
 
