@@ -1,0 +1,17 @@
+region_name,category_name,revenue,region_rank
+East,Electronics,886416.53,1
+East,Home,827917.27,2
+East,Accessories,694410.61,3
+East,Office,610314.91,4
+North,Accessories,827262.9,1
+North,Home,714068.46,2
+North,Electronics,628269.61,3
+North,Office,601605.12,4
+South,Home,895084.28,1
+South,Accessories,819786.83,2
+South,Office,786952.49,3
+South,Electronics,698555.98,4
+West,Electronics,886106.14,1
+West,Home,804958.86,2
+West,Office,730298.64,3
+West,Accessories,612459.4,4
